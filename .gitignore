@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosf
+*.sln.docstates
+
+# Build artifacts
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Tt]emp/
+*.pdb
+*.tmp
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.suo
+*.user
+
+.env
+# npm
+node_modules/
+npm-debug.log
+
+# Mac
+.DS_Store
